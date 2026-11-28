@@ -62,7 +62,6 @@ twitch.tv
 ttvnw.net
 jtvnw.net
 twitchcdn.net
-live-video.net
 ext-twitch.tv
 twitchsvc.net
 twitchcdn.com
